@@ -6,6 +6,7 @@ import CollectionsSection from '../components/home/CollectionsSection';
 import CustomerExperienceSection from '../components/home/CustomerExperienceSection';
 import FeaturedProductsSection from '../components/home/FeaturedProductsSection';
 import HeroSection from '../components/home/HeroSection';
+import PromoBannerSection from '../components/home/PromoBannerSection';
 import ReviewsSection from '../components/home/ReviewsSection';
 import WhyChooseSection from '../components/home/WhyChooseSection';
 
@@ -25,6 +26,7 @@ const Home = () => {
       <CustomerExperienceSection />
       <ReviewsSection />
       <FeaturedProductsSection />
+      <PromoBannerSection />
     </motion.main>
   );
 };
