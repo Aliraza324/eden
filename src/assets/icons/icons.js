@@ -1,4 +1,5 @@
-import { createElement, forwardRef } from 'react';
+import { createElement, forwardRef, useImperativeHandle } from 'react';
+import { motion, useAnimation } from 'motion/react';
 import {
   ArrowRightIcon,
   BananaIcon,
@@ -15,6 +16,7 @@ import {
   SparklesIcon,
   TruckIcon,
   UserIcon,
+  UsersRoundIcon,
   XIcon,
 } from 'lucide-animated';
 
@@ -120,4 +122,60 @@ export const WHY_CHOOSE_ICONS = {
   payment: WhyPaymentIcon,
   delivery: WhyDeliveryIcon,
   support: WhySupportIcon,
+};
+
+export const TrustCustomersIcon = createParentControlledIcon(
+  UsersRoundIcon,
+  'TrustCustomersIcon',
+);
+
+// Custom parent-controlled Star icon (not bundled in lucide-animated)
+export const TrustRatingIcon = forwardRef(({ size = 24, className = '' }, ref) => {
+  const controls = useAnimation();
+
+  useImperativeHandle(ref, () => ({
+    startAnimation: () =>
+      controls.start({
+        scale: [1, 1.18, 1],
+        rotate: [0, -10, 10, 0],
+        transition: { duration: 0.45, ease: 'easeInOut' },
+      }),
+    stopAnimation: () =>
+      controls.start({
+        scale: 1,
+        rotate: 0,
+        transition: { duration: 0.2 },
+      }),
+  }));
+
+  return createElement(
+    'div',
+    { className: `pointer-events-none inline-flex ${className}`.trim() },
+    createElement(
+      motion.svg,
+      {
+        width: size,
+        height: size,
+        viewBox: '0 0 24 24',
+        fill: 'none',
+        stroke: 'currentColor',
+        strokeWidth: 1.75,
+        strokeLinecap: 'round',
+        strokeLinejoin: 'round',
+        animate: controls,
+      },
+      createElement('polygon', {
+        points:
+          '12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2',
+      }),
+    ),
+  );
+});
+TrustRatingIcon.displayName = 'TrustRatingIcon';
+
+export const TRUST_METRIC_ICONS = {
+  customers: TrustCustomersIcon,
+  rating: TrustRatingIcon,
+  verified: WhyQualityIcon,
+  quality: FeatureLeafIcon,
 };

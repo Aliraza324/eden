@@ -3,6 +3,7 @@ import { fadeIn } from '../animations/animation';
 import AboutSection from '../components/home/AboutSection';
 import BestsellersSection from '../components/home/BestsellersSection';
 import CollectionsSection from '../components/home/CollectionsSection';
+import CustomerExperienceSection from '../components/home/CustomerExperienceSection';
 import HeroSection from '../components/home/HeroSection';
 import WhyChooseSection from '../components/home/WhyChooseSection';
 
@@ -19,6 +20,7 @@ const Home = () => {
       <AboutSection />
       <BestsellersSection />
       <WhyChooseSection />
+      <CustomerExperienceSection />
     </motion.main>
   );
 };
