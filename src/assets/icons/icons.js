@@ -3,6 +3,8 @@ import {
   ArrowRightIcon,
   BananaIcon,
   CartIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
   FeatherIcon,
   HeartIcon,
   HomeIcon,
@@ -50,6 +52,14 @@ export const ShopCartIcon = createParentControlledIcon(CartIcon, 'ShopCartIcon')
 export const ShopArrowRightIcon = createParentControlledIcon(
   ArrowRightIcon,
   'ShopArrowRightIcon',
+);
+export const CarouselPrevIcon = createParentControlledIcon(
+  ChevronLeftIcon,
+  'CarouselPrevIcon',
+);
+export const CarouselNextIcon = createParentControlledIcon(
+  ChevronRightIcon,
+  'CarouselNextIcon',
 );
 
 export const CollectionSkincareIcon = createParentControlledIcon(
