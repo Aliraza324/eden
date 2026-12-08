@@ -58,10 +58,11 @@ src/
 
 ---
 
-## 5. Routing Rules (`src/routes/`)
+## 5. Routing & Navigation Rules (`src/routes/`)
 - Define all routes inside `src/routes/AppRoutes.jsx` (and sub-route files in `src/routes/` if the app grows beyond 300 lines).
 - Import parent pages from `src/pages/` into `src/routes/AppRoutes.jsx`.
 - Import and render `AppRoutes` inside `src/App.jsx` wrapped with `BrowserRouter` from `react-router-dom`.
+- **Never Use `<a>` Anchor Tags:** Always use `<Link>` (or `<NavLink>`) from `react-router-dom` for all internal navigation, navbar links, cards, and CTA buttons instead of HTML `<a>` tags.
 
 ---
 

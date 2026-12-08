@@ -26,10 +26,10 @@ export const heroData = {
   ],
   primaryCta: {
     label: 'Shop Now',
-    href: '#shop',
+    to: '/shop',
   },
   secondaryCta: {
     label: 'Explore Our Collection',
-    href: '#collection',
+    to: '/collections',
   },
 };

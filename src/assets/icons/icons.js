@@ -1,9 +1,11 @@
 import { createElement, forwardRef } from 'react';
 import {
   ArrowRightIcon,
+  BananaIcon,
   CartIcon,
   FeatherIcon,
   HeartIcon,
+  HomeIcon,
   MenuIcon,
   SparklesIcon,
   UserIcon,
@@ -50,8 +52,32 @@ export const ShopArrowRightIcon = createParentControlledIcon(
   'ShopArrowRightIcon',
 );
 
+export const CollectionSkincareIcon = createParentControlledIcon(
+  SparklesIcon,
+  'CollectionSkincareIcon',
+);
+export const CollectionWellnessIcon = createParentControlledIcon(
+  FeatherIcon,
+  'CollectionWellnessIcon',
+);
+export const CollectionFoodIcon = createParentControlledIcon(
+  BananaIcon,
+  'CollectionFoodIcon',
+);
+export const CollectionLifestyleIcon = createParentControlledIcon(
+  HomeIcon,
+  'CollectionLifestyleIcon',
+);
+
 export const HERO_FEATURE_ICONS = {
   leaf: FeatureLeafIcon,
   natural: FeatureNaturalIcon,
   heart: FeatureHeartIcon,
+};
+
+export const COLLECTION_ICONS = {
+  skincare: CollectionSkincareIcon,
+  wellness: CollectionWellnessIcon,
+  food: CollectionFoodIcon,
+  lifestyle: CollectionLifestyleIcon,
 };

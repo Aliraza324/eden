@@ -16,43 +16,22 @@ import {
 import { navbarData } from '../../mockData/navbarMockData';
 
 const renderNavItem = (item, isActive, onSelect) => {
-  const baseClass = `relative whitespace-nowrap py-1 text-[13.5px] xl:text-[15px] transition-colors ${
-    isActive
-      ? 'font-medium text-[#B82E5D]'
-      : 'font-normal text-[#2B262D] hover:text-[#B82E5D]'
-  }`;
-
-  const content = (
-    <>
+  return (
+    <Link
+      key={item.id}
+      to={item.path}
+      onClick={() => onSelect(item.id)}
+      className={`relative whitespace-nowrap py-1 text-[13.5px] transition-colors xl:text-[15px] ${
+        isActive
+          ? 'font-medium text-[#B82E5D]'
+          : 'font-normal text-[#2B262D] hover:text-[#B82E5D]'
+      }`}
+    >
       <span>{item.label}</span>
       {isActive && (
         <span className="absolute right-0 -bottom-0.5 left-0 h-[2px] rounded-full bg-[#B82E5D]" />
       )}
-    </>
-  );
-
-  if (item.path.startsWith('/')) {
-    return (
-      <Link
-        key={item.id}
-        to={item.path}
-        onClick={() => onSelect(item.id)}
-        className={baseClass}
-      >
-        {content}
-      </Link>
-    );
-  }
-
-  return (
-    <a
-      key={item.id}
-      href={item.path}
-      onClick={() => onSelect(item.id)}
-      className={baseClass}
-    >
-      {content}
-    </a>
+    </Link>
   );
 };
 
@@ -153,9 +132,9 @@ const Navbar = ({ cartCount = navbarData.initialCartCount }) => {
           >
             <div className="grid grid-cols-1 gap-1 sm:grid-cols-2 sm:gap-2">
               {allLinks.map((item) => (
-                <a
+                <Link
                   key={item.id}
-                  href={item.path}
+                  to={item.path}
                   onClick={() => {
                     setActiveId(item.id);
                     setMenuOpen(false);
@@ -167,7 +146,7 @@ const Navbar = ({ cartCount = navbarData.initialCartCount }) => {
                   }`}
                 >
                   {item.label}
-                </a>
+                </Link>
               ))}
             </div>
           </motion.div>
