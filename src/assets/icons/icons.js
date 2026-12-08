@@ -4,6 +4,7 @@ import {
   ArrowRightIcon,
   BananaIcon,
   CartIcon,
+  CheckIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
   CreditCardIcon,
@@ -179,3 +180,8 @@ export const TRUST_METRIC_ICONS = {
   verified: WhyQualityIcon,
   quality: FeatureLeafIcon,
 };
+
+export const ReviewVerifiedIcon = createParentControlledIcon(
+  CheckIcon,
+  'ReviewVerifiedIcon',
+);
