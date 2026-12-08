@@ -5,11 +5,15 @@ import {
   CartIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
+  CreditCardIcon,
   FeatherIcon,
+  HeartHandshakeIcon,
   HeartIcon,
   HomeIcon,
   MenuIcon,
+  ShieldCheckIcon,
   SparklesIcon,
+  TruckIcon,
   UserIcon,
   XIcon,
 } from 'lucide-animated';
@@ -90,4 +94,30 @@ export const COLLECTION_ICONS = {
   wellness: CollectionWellnessIcon,
   food: CollectionFoodIcon,
   lifestyle: CollectionLifestyleIcon,
+};
+
+export const WhyQualityIcon = createParentControlledIcon(
+  ShieldCheckIcon,
+  'WhyQualityIcon',
+);
+export const WhyPaymentIcon = createParentControlledIcon(
+  CreditCardIcon,
+  'WhyPaymentIcon',
+);
+export const WhyDeliveryIcon = createParentControlledIcon(
+  TruckIcon,
+  'WhyDeliveryIcon',
+);
+export const WhySupportIcon = createParentControlledIcon(
+  HeartHandshakeIcon,
+  'WhySupportIcon',
+);
+
+export const WHY_CHOOSE_ICONS = {
+  leaf: FeatureLeafIcon,
+  sparkles: FeatureNaturalIcon,
+  quality: WhyQualityIcon,
+  payment: WhyPaymentIcon,
+  delivery: WhyDeliveryIcon,
+  support: WhySupportIcon,
 };

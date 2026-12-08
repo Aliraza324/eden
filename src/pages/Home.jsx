@@ -4,6 +4,7 @@ import AboutSection from '../components/home/AboutSection';
 import BestsellersSection from '../components/home/BestsellersSection';
 import CollectionsSection from '../components/home/CollectionsSection';
 import HeroSection from '../components/home/HeroSection';
+import WhyChooseSection from '../components/home/WhyChooseSection';
 
 const Home = () => {
   return (
@@ -17,6 +18,7 @@ const Home = () => {
       <CollectionsSection />
       <AboutSection />
       <BestsellersSection />
+      <WhyChooseSection />
     </motion.main>
   );
 };
