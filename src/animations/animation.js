@@ -160,3 +160,48 @@ export const modalContent = {
   visible: { opacity: 1, scale: 1, y: 0, transition: defaultTransition },
   exit: { opacity: 0, scale: 0.95, y: 12, transition: fastTransition },
 };
+
+export const navbarReveal = {
+  hidden: { opacity: 0, y: -18 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+
+export const mobileMenuPanel = {
+  hidden: { opacity: 0, y: -10, scale: 0.98 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: fastTransition,
+  },
+  exit: {
+    opacity: 0,
+    y: -10,
+    scale: 0.98,
+    transition: fastTransition,
+  },
+};
+
+export const heroStagger = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.12,
+      delayChildren: 0.12,
+    },
+  },
+};
+
+export const heroItem = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+  },
+};

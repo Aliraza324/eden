@@ -65,7 +65,18 @@ src/
 
 ---
 
-## 6. Screenshot-Driven Incremental Workflow
+## 6. Responsive Design Rules (Mandatory Across All Breakpoints)
+Every component, navbar, section, and page MUST be fully responsive with **zero horizontal overflow** (`320px` and up) across all screen sizes and tablet breakpoints:
+- **320px – 479px (Extra-Small Mobile):** Base styles (`min-w-0`, fluid/scaled typography, compact padding, properly sized logos/icons, stacked or full-width action buttons, clean mobile drawer/menu). Never let wide elements or fixed gaps push content past `320px`.
+- **480px – 639px (Large Mobile / Phablet):** Balanced spacing, comfortable touch targets, multi-column feature grids where appropriate.
+- **640px – 767px (`sm`):** Transitional mobile-to-tablet layout, horizontal button rows, divider-separated feature rows.
+- **768px – 1023px (`md` / Tablet Portrait & Landscape):** Dedicated tablet spacing, readable scrim/contrast over background visuals, responsive grid/flex wrapping, and tablet-friendly navigation (hamburger/drawer until links fit cleanly without wrapping).
+- **1024px – 1279px (`lg` / Tablet Landscape & Small Desktop):** Compact desktop nav spacing (`gap-4` / `text-sm` scaling up at `xl`) so nav items never wrap or collide, full split hero/section composition.
+- **1280px+ (`xl`, `2xl` / Large Screens):** Full reference layout, max-width container (`max-w-[1320px]`), generous whitespace, and crisp typography.
+
+---
+
+## 7. Screenshot-Driven Incremental Workflow
 - As screenshots, images, or design specs are shared:
   1. Inspect the visual layout, typography, spacing, colors, assets, and interactive states carefully.
   2. Extract static/mock text, lists, and items into `src/mockData/<componentOrPage>MockData.js`.
