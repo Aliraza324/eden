@@ -211,3 +211,34 @@ export const carouselTrackTransition = {
   stiffness: 260,
   damping: 30,
 };
+
+export const preloaderTextContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.035,
+      delayChildren: 0.08,
+    },
+  },
+};
+
+export const preloaderLetter = {
+  hidden: { opacity: 0, y: 14 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+
+export const preloaderMoveTransition = {
+  duration: 0.78,
+  ease: [0.22, 1, 0.36, 1],
+};
+
+export const preloaderBackdropTransition = {
+  duration: 0.65,
+  delay: 0.12,
+  ease: [0.22, 1, 0.36, 1],
+};

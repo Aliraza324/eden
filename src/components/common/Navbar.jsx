@@ -53,7 +53,11 @@ const Navbar = ({ cartCount = navbarData.initialCartCount }) => {
       className="relative z-30 w-full px-3 pt-3 min-[375px]:px-4 min-[375px]:pt-4 sm:px-6 sm:pt-5 md:px-8 lg:px-10 lg:pt-6 xl:px-12"
     >
       <nav className="mx-auto flex w-full max-w-[1320px] items-center justify-between gap-2 rounded-2xl border border-white/80 bg-white/80 px-3 py-2.5 shadow-[0_8px_30px_rgba(184,46,93,0.06)] backdrop-blur-md min-[375px]:px-4 sm:px-6 sm:py-3 lg:px-7 xl:px-8">
-        <Link to="/" className="flex min-w-0 shrink items-center">
+        <Link
+          id="navbar-brand-logo"
+          to="/"
+          className="flex min-w-0 shrink items-center"
+        >
           <img
             src={logoImg}
             alt={navbarData.logoAlt}

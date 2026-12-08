@@ -20,6 +20,14 @@ import {
   UsersRoundIcon,
   XIcon,
 } from 'lucide-animated';
+import {
+  FooterMailIcon,
+  SocialFacebookIcon,
+  SocialInstagramIcon,
+  SocialPinterestIcon,
+  SocialTikTokIcon,
+  SocialYoutubeIcon,
+} from './socialIcons';
 
 // Wrap lucide-animated icons so hovering the icon directly never animates it.
 // Animation only runs when a parent container triggers ref.current?.startAnimation().
@@ -185,3 +193,26 @@ export const ReviewVerifiedIcon = createParentControlledIcon(
   CheckIcon,
   'ReviewVerifiedIcon',
 );
+
+export {
+  FooterMailIcon,
+  SocialFacebookIcon,
+  SocialInstagramIcon,
+  SocialPinterestIcon,
+  SocialTikTokIcon,
+  SocialYoutubeIcon,
+};
+
+export const FOOTER_SOCIAL_ICONS = {
+  instagram: SocialInstagramIcon,
+  facebook: SocialFacebookIcon,
+  youtube: SocialYoutubeIcon,
+  pinterest: SocialPinterestIcon,
+  tiktok: SocialTikTokIcon,
+};
+
+export const FOOTER_BADGE_ICONS = {
+  delivery: WhyDeliveryIcon,
+  payment: WhyQualityIcon,
+  natural: FeatureLeafIcon,
+};
