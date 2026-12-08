@@ -4,6 +4,7 @@ import AboutSection from '../components/home/AboutSection';
 import BestsellersSection from '../components/home/BestsellersSection';
 import CollectionsSection from '../components/home/CollectionsSection';
 import CustomerExperienceSection from '../components/home/CustomerExperienceSection';
+import FeaturedProductsSection from '../components/home/FeaturedProductsSection';
 import HeroSection from '../components/home/HeroSection';
 import ReviewsSection from '../components/home/ReviewsSection';
 import WhyChooseSection from '../components/home/WhyChooseSection';
@@ -23,6 +24,7 @@ const Home = () => {
       <WhyChooseSection />
       <CustomerExperienceSection />
       <ReviewsSection />
+      <FeaturedProductsSection />
     </motion.main>
   );
 };
